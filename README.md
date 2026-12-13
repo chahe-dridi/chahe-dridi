@@ -70,7 +70,7 @@ works with **Claude Code**, **aider**, **Gemini CLI**, **Codex CLI**, **Cursor**
 |:---:|:---|:---|
 | 🔔 **[Notification Bell](https://github.com/chahe-dridi/vscode-agent-bell)** | VS Code extension: sound + OS alerts when an AI agent needs you, with alert history, reminders and Claude Code hooks | TypeScript · VS Code API · Node.js |
 | 🏦 **BanqueBT-AO** | Tendering (appel d'offres) platform for Banque de Tunisie — real-time updates, 7 parallel CI test suites, OWASP ZAP DAST, auto-deploy | React · ASP.NET Core 8 · SQL Server · SignalR · Docker · GitHub Actions |
-| 🚭 **[Nefes](https://nefes.tn/)** | Stop-smoking platform for the Tunisian association fighting lung cancer | React · Spring Boot · PostgreSQL |
+| 🚭 **[Taafi](https://taafi.tn/)** | Stop-smoking platform for the Tunisian association fighting lung cancer | React · Spring Boot · PostgreSQL |
 | 💳 **Prélèvements System** | Direct-debit management app used in production at the bank | React · ASP.NET Core 8 · SQL Server · Jenkins · SonarQube |
 | 🍽️ **TheMenuFy** | AI-powered CRM platform for restaurants | React · Node.js · MongoDB · Python |
 | 🎮 **[Tetris Multiplayer](https://buildwithai.onrender.com)** | Real-time multiplayer Tetris — [code](https://github.com/chahe-dridi/buildwithai/tree/dev) | Django · WebSockets · PostgreSQL |
